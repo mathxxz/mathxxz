@@ -8,5 +8,3 @@
 -  😁 pronomes: ele/dele
 - 📩 Contate-me: mathiollisilva1@gmail.com
 
-
-
